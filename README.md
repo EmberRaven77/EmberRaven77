@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey folks, I'm EmberRaven77 🎮
 
-<!--
-**EmberRaven77/EmberRaven77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer. Open source believer.
 
-Here are some ideas to get you started:
+> Hey there! Data analyst — cats — Lua 🎧 ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Bash
+- TypeScript, React & Node.js
+- JavaScript & React
+- Haskell
+- Go & PostgreSQL
+- Python, Go & Rust
+- CSS
+- Python
+- self-hosting
+- ⚡ I own more keyboards than desks.
+- Learning Russian
+- 🔨 Building a side project that keeps growing
+- 🧪 Exploring self-hosting
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Based in Mumbai
+- 🌱 Learning Catalan and Latvian
+
+_Happy coding!_
